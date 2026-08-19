@@ -18,3 +18,14 @@ const isFull = (course) => {
         return false;
     }
 }
+
+const openCourses = (courses) => {
+    return courses.filter(s => s.enrolled != s.cap);
+}
+
+const courseTitles = (courses) => {
+    return courses.map(s => s.title)
+}
+
+const 
+
