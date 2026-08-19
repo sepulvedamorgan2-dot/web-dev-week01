@@ -37,6 +37,12 @@ const findCourse = (courses, code) => {
 const addCourse = (courses, newCourse) => {
     return [...courses, newCourse];
 }
+// Morgan notes: .reduce needs a variable that 
+const totalCredits = (courses) => {
+    return (courses.map(s => s.credits).reduce(
+        (accumulator, currentValue) => accumulator + currentValue
+    ))
+}
 
 
 
