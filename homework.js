@@ -5,6 +5,16 @@ const courses = [
   { code: "PRG115", title: "Intro to C#", credits: 4, enrolled: 28, cap: 30 },
 ];
 
-// function courseLine(data){
+const courseLine = (course) => {
+    console.log(course);
+    const {title, credits, code} = course;
+    return `${code}: ${title} (${credits} credits)`;
+}
 
-// }
+const isFull = (course) => {
+    if (course.enrolled === course.cap){
+        return true;
+    } else{
+        return false;
+    }
+}
