@@ -6,7 +6,6 @@ const courses = [
 ];
 
 const courseLine = (course) => {
-    console.log(course);
     const {title, credits, code} = course;
     return `${code}: ${title} (${credits} credits)`;
 }
@@ -20,12 +19,27 @@ const isFull = (course) => {
 }
 
 const openCourses = (courses) => {
-    return courses.filter(s => s.enrolled != s.cap);
+    return courses.filter(s => s.enrolled < s.cap);
 }
 
 const courseTitles = (courses) => {
     return courses.map(s => s.title)
 }
 
-const 
+const openCourseLines = (courses) => {
+    return courses.filter(s => s.enrolled < s.cap).map(s => `${s.code}: ${s.title} (${s.credits} credits)`);
+}
+
+const findCourse = (courses, code) => {
+    return courses.find(s => s.code === code); 
+}
+
+const addCourse = (courses, newCourse) => {
+    return [...courses, newCourse];
+}
+
+
+
+
+
 
